@@ -25,6 +25,8 @@ from langchain.chains import RetrievalQA
 from langchain.prompts import PromptTemplate
 from langchain.document_loaders import BSHTMLLoader
 
+import utils.transport
+import utils.session
 # Configuration variables
 CHUNK_SIZE = 1000
 CHUNK_OVERLAP = 100
